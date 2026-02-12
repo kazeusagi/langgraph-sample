@@ -1,0 +1,26 @@
+{
+  "name": "LangGraph Sample",
+  "dockerComposeFile": "compose.yml",
+  "service": "app",
+  "remoteUser": "user",
+  "workspaceFolder": "/home/user/app",
+  "forwardPorts": [],
+  "initializeCommand": ".devcontainer/initializeCommand.sh",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "username": "user",
+      "userUid": "1000",
+      "userGid": "1000"
+    } // git, sudo, etc
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "oderwat.indent-rainbow",
+        "streetsidesoftware.code-spell-checker",
+        "fabiospampinato.vscode-terminals",
+        "ms-python.python"
+      ]
+    }
+  }
+}
