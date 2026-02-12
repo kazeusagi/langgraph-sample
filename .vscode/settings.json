@@ -1,0 +1,6 @@
+{
+  "[python][toml]": {
+    "editor.tabSize": 4
+  },
+  "python.defaultInterpreterPath": ".venv/bin/python",
+}
