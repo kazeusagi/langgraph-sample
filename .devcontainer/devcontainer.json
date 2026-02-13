@@ -16,10 +16,9 @@
   "customizations": {
     "vscode": {
       "extensions": [
-        "oderwat.indent-rainbow",
-        "streetsidesoftware.code-spell-checker",
         "fabiospampinato.vscode-terminals",
-        "ms-python.python"
+        "ms-python.python",
+        "tamasfe.even-better-toml"
       ]
     }
   }

@@ -4,16 +4,14 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = [
-    "langgraph>=1.0.8",
-]
+dependencies = ["langchain>=1.2.10", "langgraph>=1.0.8"]
 
 [dependency-groups]
-dev = [
-    "taskipy>=1.14.1",
-    "marimo>=0.19.10",
-]
+dev = ["taskipy>=1.14.1", "marimo>=0.19.10"]
 
 [tool.taskipy.tasks]
 notebook = "marimo edit"
 lint = "pylint tests taskipy"
+
+[tool.marimo.display]
+theme = "dark"
